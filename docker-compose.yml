@@ -1,0 +1,40 @@
+name: financial-disclosure-intelligence
+
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: docker/pipeline.Dockerfile
+    user: "1000:1000"
+    environment:
+      SEC_CONTACT: ${SEC_CONTACT:-}
+      DATABRICKS_HOST: ${DATABRICKS_HOST:-}
+      DATABRICKS_TOKEN: ${DATABRICKS_TOKEN:-}
+      EMBEDDING_THREADS: ${EMBEDDING_THREADS:-10}
+      HF_HOME: /app/data/models
+    volumes:
+      - ./data:/app/data
+      - ./web/data:/app/web/data
+      - ./results:/app/results
+
+  app:
+    image: financial-disclosure-intelligence-app
+    build:
+      context: .
+      dockerfile: docker/app.Dockerfile
+    user: "1000:1000"
+    environment:
+      DATABRICKS_HOST: ${DATABRICKS_HOST:-}
+      DATABRICKS_TOKEN: ${DATABRICKS_TOKEN:-}
+      EMBEDDING_THREADS: 4
+      HF_HOME: /app/data/models
+    volumes:
+      - ./data:/app/data
+      - ./web/data:/app/web/data:ro
+    ports:
+      - "127.0.0.1:8010:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as r; r.urlopen('http://localhost:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
