@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An AI analyst that plans its own research in the reports of 100 companies, writes a short brief and lets a second AI check every sentence.">
+<title>Financial Disclosure Intelligence</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="studio/style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header>
+  <a class="name" href="#">Financial Disclosure Intelligence</a>
+  <a class="fresh" href="#" id="fresh" hidden>New question</a>
+  <button type="button" id="theme"></button>
+</header>
+<main id="home">
+  <section class="ask">
+    <h1>What do you want to know about a company?</h1>
+    <p>An AI analyst plans the research, works through the official reports of 100 large companies listed in the United States and writes a short brief. A second AI checks every sentence against the evidence.</p>
+    <p class="recorded" id="recorded" hidden>This public version plays back real research that was recorded with the full application. Choose a question below to watch it. To ask your own questions, <a href="https://github.com/JabinTasnimUrmy/financial-disclosure-intelligence">run the project on your computer</a>.</p>
+    <form id="form">
+      <label for="question" class="unseen">Your question</label>
+      <textarea id="question" rows="3" minlength="10" maxlength="500" required placeholder="For example: How dependent is NVIDIA on China, and what has changed?"></textarea>
+      <div><span>Ask an open question in your own words. <a href="#companies" id="which" hidden></a></span><button type="submit">Start the research</button></div>
+    </form>
+  </section>
+  <section class="missions" id="ideas"><h2 id="about">Questions to start with</h2><div id="missions"></div></section>
+  <section class="companies" id="companies" hidden>
+    <div><h2></h2><p id="hint">Choose a company to see questions about it.</p>
+    <label for="search" class="unseen">Find a company</label>
+    <input id="search" type="search" placeholder="Find a company or a sector" autocomplete="off"></div>
+    <div id="sectors"></div>
+    <p id="nobody" hidden>This company is not in the collection.</p>
+  </section>
+  <section class="earlier" id="earlier" hidden><h2>Finished research</h2><ol id="runs"></ol></section>
+</main>
+<main id="room" hidden>
+  <aside id="log" aria-live="polite"></aside>
+  <article id="brief"></article>
+  <aside id="board"><h2>Evidence</h2><div id="cards"></div></aside>
+</main>
+<footer>
+  <span>Based on public annual and quarterly reports filed with the US Securities and Exchange Commission. The AI can be wrong. This is not investment advice.</span>
+</footer>
+<script type="module" src="studio/main.js"></script>
+</body>
+</html>
