@@ -4,6 +4,12 @@ An AI analyst for the official reports of 100 large companies listed in the Unit
 
 **[Open the public page](https://jabintasnimurmy.github.io/financial-disclosure-intelligence)** to watch six recorded research runs. No installation is needed.
 
+**1. Ask a question in your own words**
+
+![The start page with a question about Qualcomm](docs/question.png)
+
+**2. Read the finished brief, with the research steps on the left and the evidence on the right**
+
 ![A finished brief with the research steps, the audit and the evidence](docs/research.png)
 
 ## How a question is answered
