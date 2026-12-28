@@ -1,0 +1,21 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the pipeline image
+        run: docker build --file docker/pipeline.Dockerfile --tag disclosure-pipeline .
+      - name: Run the tests
+        run: docker run --rm disclosure-pipeline pytest -q -p no:cacheprovider
+      - name: Build the app image
+        run: docker build --file docker/app.Dockerfile --tag disclosure-app .
