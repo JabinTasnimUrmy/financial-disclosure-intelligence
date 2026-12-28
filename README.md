@@ -6,11 +6,17 @@ An AI analyst for the official reports of 100 large companies listed in the Unit
 
 **1. Ask a question in your own words**
 
-![The start page with a question about Qualcomm](docs/question.png)
+![The start page with a question about Intel](docs/question.png)
 
 **2. Read the finished brief, with the research steps on the left and the evidence on the right**
 
-![A finished brief with the research steps, the audit and the evidence](docs/research.png)
+![The finished brief about Intel with sources, audit result and evidence](docs/research.png)
+
+**3. See what the auditor corrected**
+
+The first version placed the 20.9% growth next to the figure for March 2026. The growth compares September 2026 with a year before, so the sentence was rewritten.
+
+![The auditor explains why a sentence was rejected and shows the corrected version](docs/correction.png)
 
 ## How a question is answered
 
@@ -38,7 +44,8 @@ What these numbers do not say:
 
 - The figures tool and the answer key use the same official data. The questions therefore test planning, choice of tool, writing and checking, not the data itself.
 - The planted mistakes follow fixed patterns. A close reading of 12 practice briefs still found a few subtle mistakes that had passed, for example two products treated as one. Open briefs can contain mistakes, so every sentence links to its source.
-- Both unanswered questions were about Procter & Gamble, which the planner did not recognise. The planner now gets the names of the companies in the question. The result above was measured before this change.
+- Both unanswered questions were about Procter & Gamble, which the planner did not recognise. The planner now gets the names of the companies in the question.
+- Open questions about a company now also bring in the quarters after the last full year, because an answer from the annual report alone can be out of date. Both changes were made after the exam, and the result above was measured before them.
 
 ### Changes between two annual reports
 
