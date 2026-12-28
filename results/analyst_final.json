@@ -1,0 +1,35 @@
+{
+  "questions": {
+    "count": 175,
+    "right": 98.9,
+    "wrong": 0.0,
+    "no_answer": 1.1,
+    "by_kind": {
+      "value": "24 of 25",
+      "quarter": "24 of 25",
+      "change": "25 of 25",
+      "margin": "25 of 25",
+      "comparison": "25 of 25",
+      "ranking": "25 of 25",
+      "not in the collection": "25 of 25"
+    }
+  },
+  "auditor": {
+    "false_sentences": 297,
+    "false_caught": 100.0,
+    "true_sentences": 197,
+    "true_kept": 100.0,
+    "by_kind": {
+      "true change": "47 of 47",
+      "possible risk told as a fact": "50 of 50",
+      "true sentence": "50 of 50",
+      "number of another year": "50 of 50",
+      "table figure of another year": "50 of 50",
+      "reversed meaning": "50 of 50",
+      "true figure": "50 of 50",
+      "true table figure": "50 of 50",
+      "wrong direction": "47 of 47",
+      "figure of another company": "50 of 50"
+    }
+  }
+}

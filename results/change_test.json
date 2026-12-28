@@ -1,0 +1,32 @@
+{
+  "planted": 1592,
+  "companies": 91,
+  "found": {
+    "happened": {
+      "count": 332,
+      "share": 99.4
+    },
+    "added": {
+      "count": 342,
+      "share": 85.1
+    },
+    "dropped": {
+      "count": 348,
+      "share": 77.3
+    },
+    "reworded": {
+      "count": 354,
+      "share": 0.0
+    },
+    "new date": {
+      "count": 216,
+      "share": 0.0
+    }
+  },
+  "judged": {
+    "asked": 120,
+    "answered": 119,
+    "important_kept": 68.8,
+    "routine_dropped": 100.0
+  }
+}
