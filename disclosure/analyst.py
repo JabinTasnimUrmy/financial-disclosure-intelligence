@@ -5,7 +5,7 @@ import time
 from disclosure.answering import read_answer
 from disclosure.claims import MEASURES
 from disclosure.explain import TOPICS
-from disclosure.proof import problem
+from disclosure.proof import YEAR, problem
 from disclosure.tools import TOOLS, NothingFound
 
 ROUNDS, MOST_ACTIONS, MOST_EVIDENCE = 3, 6, 34
@@ -90,6 +90,8 @@ WRITER = """You write a short research brief for a busy reader. Use only the num
 - Texts often list several numbers for several years, with the word respectively or in columns. Match them in order.
 - Use the name of a measure exactly as the evidence does. Revenue is not product revenue.
 - If the question asks about the latest period, always give the last period of the series.
+- If the evidence has quarters after the last full year, answer also says what these newest quarters show. Judge a company by
+  its newest figures, not only by the last full year.
 - The old and the new text of a change may be about two different products or events. Then do not call it a move or a
   delay, say only what the new text adds.
 - Never write a sentence about what the evidence does not contain. That belongs only in missing.
@@ -212,6 +214,7 @@ class Analyst:
 
     def research(self, question, context, evidence):
         named = [row["name"] for row in self.toolbox.library.find_companies(question)]
+        newest = not YEAR.search(question) or "since" in question.lower()
         done, notes, texts = set(), [], {one["text"] for one in evidence}
         for number in range(1, ROUNDS + 1):
             yield {"type": "status", "agent": "planner", "text": "Planning the research" if number == 1 else "Reading the evidence and looking for gaps"}
@@ -234,7 +237,7 @@ class Analyst:
                 step = f"{number}.{place}"
                 yield {"type": "action", "id": step, "tool": str(action.get("tool")), "text": self.toolbox.describe(action)}
                 try:
-                    found = self.toolbox.use(action)
+                    found = self.toolbox.use(action | {"newest": newest})
                 except NothingFound as error:
                     notes.append(f"- {self.toolbox.describe(action)}: {error}")
                     yield {"type": "result", "id": step, "evidence": [], "text": str(error)}

@@ -8,6 +8,7 @@ from disclosure import settings
 from disclosure.book import Book
 from disclosure.history import read_history
 from disclosure.library import Library
+from disclosure.tools import Toolbox
 
 ABOUT = {"ticker": "A", "cik": 7, "accession": "0000000007-26-000001", "period_end": "2025-12-31"}
 QUARTERS = [("2025-01-01", "2025-03-31"), ("2025-04-01", "2025-06-30"), ("2025-07-01", "2025-09-30"), ("2025-10-01", "2025-12-31")]
@@ -58,3 +59,12 @@ def test_quarters_are_read_or_calculated(book):
     assert book.value("A", "free_cash_flow", (2025, 3)) == 3e9
     assert book.value("A", "total_assets", (2025, 3)) == 80e9
     assert book.value("A", "revenue", (2026, 1)) == 30e9
+
+
+def test_newer_quarters_come_with_the_years(book):
+    tools = Toolbox(book.library, None, None, book)
+    action = {"company": "Alpha", "measure": "revenue", "basis": "value", "period": "years"}
+    years, quarters = tools.figures(action | {"newest": True})
+    assert (years["quarters"], quarters["quarters"]) == (False, True)
+    assert years["points"][-1]["end"] == "2025-12-31" and quarters["points"][-1]["end"] == "2026-03-31"
+    assert len(tools.figures(action)) == 1

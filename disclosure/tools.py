@@ -102,7 +102,15 @@ class Toolbox:
         lines = [
             f"{point['when']}: {point['shown']}{self.beside(point)}" for point in points
         ]
-        return [{"kind": "series", "title": title, "points": points, "basis": basis, "quarters": quarters, "text": f"{title}\n" + "\n".join(lines)}]
+        series = {"kind": "series", "title": title, "points": points, "basis": basis, "quarters": quarters, "text": f"{title}\n" + "\n".join(lines)}
+        return [series, *self.newer_quarters(action, points[-1]["end"])] if action.get("newest") and not quarters else [series]
+
+    def newer_quarters(self, action, end):
+        try:
+            series = self.figures(action | {"period": "quarters", "newest": False})
+        except NothingFound:
+            return []
+        return series if series[0]["points"][-1]["end"] > end else []
 
     def beside(self, point):
         parts = []
