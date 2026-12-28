@@ -1,0 +1,99 @@
+ticker,name,fund_name,sector
+NVDA,NVIDIA,NVIDIA CORP,Technology
+GOOGL,Alphabet,ALPHABET INC,Technology
+AAPL,Apple,APPLE INC,Technology
+MSFT,Microsoft,MICROSOFT CORP,Technology
+AMZN,Amazon,AMAZON.COM INC,Consumer
+AVGO,Broadcom,BROADCOM INC,Technology
+META,Meta Platforms,META PLATFORMS INC,Technology
+MU,Micron Technology,Micron Technology Inc,Technology
+LLY,Eli Lilly,Eli Lilly & Co,Health
+TSLA,Tesla,Tesla Inc,Consumer
+AMD,Advanced Micro Devices,Advanced Micro Devices Inc,Technology
+JPM,JPMorgan Chase,JPMORGAN CHASE & CO,Financial
+INTC,Intel,INTEL CORP,Technology
+BRK-B,Berkshire Hathaway,Berkshire Hathaway Inc,Financial
+V,Visa,VISA INC,Financial
+LRCX,Lam Research,Lam Research Corp,Technology
+AMAT,Applied Materials,APPLIED MATERIALS INC,Technology
+JNJ,Johnson & Johnson,JOHNSON & JOHNSON,Health
+BAC,Bank of America,BANK OF AMERICA CORP,Financial
+CSCO,Cisco Systems,CISCO SYSTEMS INC,Technology
+UNH,UnitedHealth Group,UNITEDHEALTH GROUP INC,Health
+KLAC,KLA Corporation,KLA CORP,Technology
+MA,Mastercard,MASTERCARD INC,Financial
+PM,Philip Morris International,PHILIP MORRIS INTL INC,Consumer
+ABBV,AbbVie,ABBVIE INC,Health
+WMT,Walmart,WALMART INC,Consumer
+GE,General Electric,General Electric Co,Industrial
+CAT,Caterpillar,CATERPILLAR INC,Industrial
+WFC,Wells Fargo,WELLS FARGO & COMPANY,Financial
+GS,Goldman Sachs,GOLDMAN SACHS GROUP INC,Financial
+MS,Morgan Stanley,MORGAN STANLEY,Financial
+COST,Costco Wholesale,Costco Wholesale Corp,Consumer
+ORCL,Oracle,ORACLE CORP,Technology
+MRK,Merck,Merck & Co Inc,Health
+TXN,Texas Instruments,TEXAS INSTRUMENTS INC,Technology
+HD,Home Depot,HOME DEPOT INC,Consumer
+CVX,Chevron,Chevron Corp,Energy
+SNDK,Sandisk,Sandisk Corp,Technology
+KO,Coca-Cola,Coca-Cola Co/The,Consumer
+C,Citigroup,CITIGROUP INC,Financial
+WDC,Western Digital,WESTERN DIGITAL CORP,Technology
+GEV,GE Vernova,GE VERNOVA INC,Industrial
+PG,Procter & Gamble,Procter & Gamble Co/The,Consumer
+RTX,RTX Corporation,RTX CORP,Industrial
+APH,Amphenol,AMPHENOL CORP,Technology
+MRVL,Marvell Technology,MARVELL TECHNOLOGY INC,Technology
+AMGN,Amgen,AMGEN INC,Health
+BA,Boeing,BOEING CO,Industrial
+PANW,Palo Alto Networks,Palo Alto Networks Inc,Technology
+PLTR,Palantir Technologies,Palantir Technologies Inc,Technology
+WELL,Welltower,Welltower Inc,Real estate
+ADI,Analog Devices,ANALOG DEVICES INC,Technology
+QCOM,Qualcomm,QUALCOMM INC,Technology
+IBM,IBM,IBM CORP,Technology
+GILD,Gilead Sciences,GILEAD SCIENCES INC,Health
+CVS,CVS Health,CVS HEALTH CORP,Health
+TMO,Thermo Fisher Scientific,Thermo Fisher Scientific Inc,Health
+SCHW,Charles Schwab,Charles Schwab Corp/The,Financial
+VZ,Verizon,VERIZON COMMUNICATIONS,Communication
+VRTX,Vertex Pharmaceuticals,Vertex Pharmaceuticals Inc,Health
+UNP,Union Pacific,UNION PACIFIC CORP,Industrial
+CRWD,CrowdStrike,Crowdstrike Holdings Inc,Technology
+PEP,PepsiCo,PEPSICO INC,Consumer
+NEE,NextEra Energy,NEXTERA ENERGY INC,Utilities
+ANET,Arista Networks,Arista Networks Inc,Technology
+COP,ConocoPhillips,ConocoPhillips,Energy
+ABT,Abbott Laboratories,ABBOTT LABORATORIES,Health
+AXP,American Express,AMERICAN EXPRESS CO,Financial
+MCD,McDonald's,MCDONALD'S CORP,Consumer
+T,AT&T,AT&T INC,Communication
+APP,AppLovin,APPLOVIN CORP,Technology
+GLW,Corning,CORNING INC,Technology
+SBUX,Starbucks,STARBUCKS CORP,Consumer
+TJX,TJX Companies,TJX Cos Inc/The,Consumer
+DE,Deere & Company,DEERE & COMPANY,Industrial
+BKNG,Booking Holdings,Booking Holdings Inc,Consumer
+DIS,Walt Disney,Walt Disney Co/The,Communication
+COF,Capital One,CAPITAL ONE FINANCIAL CO,Financial
+CRM,Salesforce,SALESFORCE INC,Technology
+PLD,Prologis,Prologis Inc,Real estate
+ISRG,Intuitive Surgical,Intuitive Surgical Inc,Health
+UBER,Uber Technologies,UBER TECHNOLOGIES INC,Industrial
+DHR,Danaher,Danaher Corp,Health
+PGR,Progressive,Progressive Corp/The,Financial
+BLK,BlackRock,BLACKROCK INC,Financial
+SO,Southern Company,Southern Co/The,Utilities
+CMCSA,Comcast,COMCAST CORP,Communication
+HWM,Howmet Aerospace,HOWMET AEROSPACE INC,Industrial
+LOW,Lowe's,LOWE'S COS INC,Consumer
+PNC,PNC Financial Services,PNC FINANCIAL SERVICES,Financial
+BMY,Bristol-Myers Squibb,BRISTOL-MYERS SQUIBB CO,Health
+CDNS,Cadence Design Systems,Cadence Design Systems Inc,Technology
+DDOG,Datadog,Datadog Inc,Technology
+VRT,Vertiv,Vertiv Holdings Co,Industrial
+MRSH/MMC,Marsh McLennan,Marsh & McLennan Cos Inc,Financial
+EQIX,Equinix,EQUINIX INC,Real estate
+MO,Altria,ALTRIA GROUP INC,Consumer
+PWR,Quanta Services,QUANTA SERVICES INC,Industrial
