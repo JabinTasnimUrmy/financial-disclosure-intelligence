@@ -1,5 +1,17 @@
 [
   {
+    "id": "c8e42d18090d",
+    "question": "Has Intel turned the corner?",
+    "title": "Intel revenue up but earnings remain volatile",
+    "date": "2026-12-28T09:36:45+00:00"
+  },
+  {
+    "id": "f8f565947288",
+    "question": "How dependent is NVIDIA on China? Show its revenue from China and what the company says differently than a year ago.",
+    "title": "NVIDIA's revenue from China and increased market foreclosure",
+    "date": "2026-12-28T09:04:38+00:00"
+  },
+  {
     "id": "4aab8e440669",
     "question": "What are the biggest risks for Cadence Design Systems, and which of them are new?",
     "title": "Cadence faces geopolitical, export, cybersecurity, and compliance risks, with new export-control penalties and license changes",
@@ -12,21 +24,9 @@
     "date": "2026-12-28T00:00:00+00:00"
   },
   {
-    "id": "161c6bbd1eff",
-    "question": "Has Arista Networks become stronger or weaker in the latest quarters?",
-    "title": "Arista Networks shows stronger financial performance in latest quarters",
-    "date": "2026-12-28T00:00:00+00:00"
-  },
-  {
     "id": "fdf7804e0028",
     "question": "How does Charles Schwab compare with similar companies in growth and profitability?",
     "title": "Charles Schwab leads revenue growth but trails peers in net income",
-    "date": "2026-12-28T00:00:00+00:00"
-  },
-  {
-    "id": "04c745d67296",
-    "question": "How does Home Depot compare with similar companies in growth and profitability?",
-    "title": "Home Depot growth slower but profit margin higher than peers",
     "date": "2026-12-28T00:00:00+00:00"
   },
   {
